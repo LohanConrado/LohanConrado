@@ -37,7 +37,7 @@ Atualmente, estou aprofundando meus conhecimentos em desenvolvimento back-end co
 ## Minhas atividades:
 
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#4](undefined) in [LohanConrado/clancy-larp](https://github.com/LohanConrado/clancy-larp)
+1. 🚀 Published release [Clancy v1.0.0](https://github.com/LohanConrado/clancy-larp/releases/tag/v1.0.0) in [LohanConrado/clancy-larp](https://github.com/LohanConrado/clancy-larp)
 2. ❌ Merged PR [#3](undefined) in [LohanConrado/clancy-larp](https://github.com/LohanConrado/clancy-larp)
 3. ❌ Merged PR [#2](undefined) in [LohanConrado/clancy-larp](https://github.com/LohanConrado/clancy-larp)
 4. 💪 Opened PR [#4](undefined) in [LohanConrado/clancy-larp](https://github.com/LohanConrado/clancy-larp)
